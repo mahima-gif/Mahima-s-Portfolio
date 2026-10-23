@@ -1,0 +1,11 @@
+# System & Cache files
+.adal/
+.agents/
+skills-lock.json
+__pycache__/
+*.pyc
+
+# Scripts
+generate_resume.py
+verify_deploy.py
+audit_portfolio.py
