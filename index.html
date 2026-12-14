@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mahima | Aspiring Full-Stack Software Developer & AI Systems</title>
+  <title>Mahima | Full-Stack Developer — Python, Node.js, Express, MongoDB & AI</title>
   
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Portfolio of Mahima — Aspiring Full-Stack Software Developer currently pursuing B.Sc. Computer Science (AI & Data Science, Class of 2028). Specializing in Python backend architectures (Flask, FastAPI), relational databases, and Google Gemini AI integration.">
-  <meta name="keywords" content="Mahima, Aspiring Full-Stack Developer, Python Developer, AI Engineer, Flask, FastAPI, Gemini API, SQLite, Software Internship, Hosur, India">
+  <meta name="description" content="Portfolio of Mahima — Full-Stack Developer and B.Sc. Computer Science (AI & Data Science, Class of 2028) student in Hosur, India. Internship experience building Node.js, Express, MongoDB, JWT, Python (Flask, FastAPI) and Gemini AI web applications.">
+  <meta name="keywords" content="Mahima, Full Stack Developer, Internship, Node.js, Express, MongoDB, JWT, Python, Flask, FastAPI, Gemini API, SQLite, Hosur, India">
   <meta name="author" content="Mahima">
   
   <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="Mahima | Aspiring Full-Stack Software Developer">
-  <meta property="og:description" content="Aspiring Full-Stack Software Developer (Class of 2028) building end-to-end Python web apps, scalable backend APIs, and applied AI systems.">
+  <meta property="og:title" content="Mahima | Full-Stack Developer — Python, Node.js & AI">
+  <meta property="og:description" content="Full-Stack Developer in Hosur, India (Class of 2028) with internship experience in Node.js, Express, MongoDB, JWT, Python (Flask, FastAPI) and Gemini AI integration.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mahima-gif.github.io/">
+  <meta property="og:url" content="https://mahima-gif.github.io/Mahima-s-Portfolio/">
   
   <!-- Favicon (Inline SVG) -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%230ea5e9'/><text x='50' y='65' font-size='50' font-family='sans-serif' font-weight='800' fill='white' text-anchor='middle'>M</text></svg>">
@@ -844,6 +844,86 @@
     }
 
     /* ==========================================================================
+       EXPERIENCE SECTION
+       ========================================================================== */
+    .experience-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .experience-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--card-shadow);
+      transition: var(--transition-smooth);
+    }
+
+    .experience-card:hover {
+      border-color: var(--border-accent);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px var(--accent-glow);
+    }
+
+    .experience-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.15rem;
+    }
+
+    .experience-role {
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .experience-company {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 0.2rem;
+    }
+
+    .experience-subprojects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1.15rem;
+    }
+
+    .experience-project-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.35rem 0.8rem;
+      border-radius: var(--radius-full);
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid var(--border-accent);
+      transition: var(--transition-smooth);
+    }
+
+    .experience-project-chip:hover {
+      background: var(--accent);
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
+
+    .experience-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1.35rem;
+    }
+
+    /* ==========================================================================
        PROJECTS SECTION (With Visual Mockups)
        ========================================================================== */
     .projects-grid {
@@ -930,6 +1010,45 @@
       object-fit: cover;
       transition: transform 0.45s ease;
       display: block;
+    }
+
+    .project-placeholder-preview {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      text-align: center;
+      background: radial-gradient(circle at top right, var(--accent-soft), transparent 65%), var(--bg-secondary);
+      color: var(--text-primary);
+    }
+
+    .project-placeholder-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: var(--radius-md);
+      background: var(--accent-soft);
+      border: 1px solid var(--border-accent);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .project-placeholder-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+
+    .project-placeholder-sub {
+      font-size: 0.78rem;
+      color: var(--text-secondary);
     }
 
     .project-card:hover .project-img {
@@ -1167,6 +1286,13 @@
       display: flex;
       align-items: center;
       gap: 0.4rem;
+    }
+
+    .cert-meta {
+      font-size: 0.825rem;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+      line-height: 1.45;
     }
 
     /* ==========================================================================
@@ -1603,6 +1729,7 @@
       <ul class="nav-links">
         <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
         <li><a href="#education" class="nav-link">Education</a></li>
         <li><a href="#certifications" class="nav-link">Certifications</a></li>
@@ -1617,7 +1744,7 @@
           <i class="fa-solid fa-sun" id="themeIcon"></i>
         </button>
 
-        <a href="Mahima_Resume.pdf" download="Mahima_Resume.pdf" class="nav-resume-btn" target="_blank" aria-label="Download Mahima's Resume">
+        <a href="Mahima_Resume.pdf" download="Mahima_Resume.pdf" class="nav-resume-btn" target="_blank" rel="noopener noreferrer" aria-label="Download Mahima's Resume">
           <i class="fa-solid fa-file-arrow-down"></i>
           <span>Resume</span>
         </a>
@@ -1638,12 +1765,13 @@
     <div class="mobile-nav" id="mobileNav">
       <a href="#about" class="mobile-nav-link">About</a>
       <a href="#skills" class="mobile-nav-link">Skills</a>
+      <a href="#experience" class="mobile-nav-link">Experience</a>
       <a href="#projects" class="mobile-nav-link">Projects</a>
       <a href="#education" class="mobile-nav-link">Education</a>
       <a href="#certifications" class="mobile-nav-link">Certifications</a>
       <a href="#connect" class="mobile-nav-link">Connect</a>
       <a href="#contact" class="mobile-nav-link">Contact</a>
-      <a href="Mahima_Resume.pdf" download="Mahima_Resume.pdf" class="mobile-nav-link" target="_blank" style="color: var(--accent); font-weight: 700;"><i class="fa-solid fa-file-arrow-down" style="margin-right: 6px;"></i>Download Resume</a>
+      <a href="Mahima_Resume.pdf" download="Mahima_Resume.pdf" class="mobile-nav-link" target="_blank" rel="noopener noreferrer" style="color: var(--accent); font-weight: 700;"><i class="fa-solid fa-file-arrow-down" style="margin-right: 6px;"></i>Download Resume</a>
     </div>
   </nav>
 
@@ -1659,7 +1787,7 @@
           <div class="hero-badge-wrap">
             <span class="status-badge">
               <span class="pulse-dot"></span>
-              Aspiring Full-Stack Developer &bull; Open to Internships
+              Full-Stack Developer &bull; Open to Internships and Entry-Level Roles
             </span>
           </div>
 
@@ -1669,18 +1797,18 @@
 
           <!-- Animated Typewriter -->
           <div class="typing-container">
-            <span>I build as an</span>
+            <span>I build as a</span>
             <span class="typed-text" id="typedRole"></span>
             <span class="cursor"></span>
           </div>
 
           <p class="hero-intro">
-            Aspiring Full-Stack Software Developer currently pursuing B.Sc. Computer Science (AI & Data Science, Class of 2028). Passionate about architecting reliable Python backend services, dynamic interfaces, and intelligent GenAI-integrated applications.
+            I am a B.Sc. Computer Science (AI & Data Science, Class of 2028) student with two completed full-stack internships at Cognifyz IT Solutions and VirtualWorks by Noivrn. I build web applications using Python (Flask, FastAPI), Node.js (Express, MongoDB), and Google Gemini AI integration.
           </p>
 
           <div class="hero-role-callout">
             <i class="fa-solid fa-compass" style="color: var(--accent);"></i>
-            <span>Seeking a <strong>Software or AI Internship</strong> (Python, backend and AI-integrated web applications).</span>
+            <span>Open to <strong>Software or AI Internships and Entry-Level Roles</strong> (Python, Node.js and AI-integrated web applications).</span>
           </div>
 
           <!-- Hero Buttons -->
@@ -1690,7 +1818,7 @@
               <span>View Projects</span>
             </a>
             <!-- Link to Mahima_Resume.pdf placed in the same folder -->
-            <a href="Mahima_Resume.pdf" download="Mahima_Resume.pdf" class="btn-secondary" target="_blank">
+            <a href="Mahima_Resume.pdf" download="Mahima_Resume.pdf" class="btn-secondary" target="_blank" rel="noopener noreferrer">
               <i class="fa-solid fa-file-arrow-down"></i>
               <span>Download Resume</span>
             </a>
@@ -1741,10 +1869,10 @@
         <!-- 2 Short Paragraphs based strictly on summary -->
         <div class="about-narrative reveal">
           <p>
-            As an <strong>aspiring full-stack software developer</strong> pursuing a B.Sc. in Computer Science (AI & Data Science, Class of 2028), I build production-ready web applications with Flask, FastAPI, SQLite, and Google Gemini integration. My engineering mindset focuses on writing modular backend logic, architecting clean relational schemas with SQLAlchemy, and blending deterministic systems with generative AI to produce high-reliability software.
+            I am a B.Sc. Computer Science (AI & Data Science, Class of 2028) student and <strong>Full-Stack Developer</strong> with two completed internships at <strong>Cognifyz IT Solutions</strong> and <strong>VirtualWorks by Noivrn</strong>. I build full-stack web applications using <strong>Python (Flask, FastAPI)</strong> and <strong>Node.js (Express, MongoDB)</strong>, focusing on secure authentication, REST APIs, automated testing, and <strong>Google Gemini AI integration</strong>.
           </p>
           <p>
-            During my academic journey, I have taken three complete products from architecture to implementation: a full-stack study-planning platform with 70+ routes, an ATS resume-analysis tool with automated document generation, and an AI budgeting assistant. I am actively looking for a <strong>Full-Stack Software or AI Internship</strong> where I can collaborate with talented engineering teams, contribute clean code, and build reliable, useful products.
+            Across my internships and personal projects, I have delivered Node.js backend systems with JWT, OAuth 2.0, RBAC, BullMQ, and Redis alongside Python applications including a full-stack study planner, an ATS resume analyser, and a hybrid AI budget assistant. I am open to <strong>internships and entry-level roles</strong> where I can contribute reliable code and continue growing as a software and AI developer.
           </p>
         </div>
 
@@ -1756,7 +1884,7 @@
           </h3>
           <div class="fact-item">
             <span class="fact-label">Role</span>
-            <span class="fact-value" style="color: var(--accent);">Aspiring Full-Stack Developer</span>
+            <span class="fact-value" style="color: var(--accent);">Full-Stack Developer</span>
           </div>
           <div class="fact-item">
             <span class="fact-label">Degree</span>
@@ -1772,11 +1900,11 @@
           </div>
           <div class="fact-item">
             <span class="fact-label">Focus</span>
-            <span class="fact-value">Python + AI Integration</span>
+            <span class="fact-value">Python, Node.js and AI Integration</span>
           </div>
           <div class="fact-item">
             <span class="fact-label">Status</span>
-            <span class="fact-value open-tag">Open to internships</span>
+            <span class="fact-value open-tag">Open to internships and entry-level roles</span>
           </div>
         </div>
       </div>
@@ -1811,7 +1939,7 @@
           </p>
           <div class="skill-chips-wrap">
             <span class="skill-chip"><i class="fa-brands fa-python"></i> Python</span>
-            <span class="skill-chip"><i class="fa-brands fa-js"></i> JavaScript</span>
+            <span class="skill-chip"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</span>
             <span class="skill-chip"><i class="fa-brands fa-html5"></i> HTML5</span>
             <span class="skill-chip"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
           </div>
@@ -1829,15 +1957,24 @@
             </div>
           </div>
           <p class="skill-category-desc">
-            Architecting robust RESTful APIs, relational data models, and secure authentication flows.
+            Architecting RESTful APIs, relational and NoSQL data models, background queues, and secure authentication flows.
           </p>
           <div class="skill-chips-wrap">
             <span class="skill-chip"><i class="fa-solid fa-bolt"></i> FastAPI</span>
             <span class="skill-chip"><i class="fa-solid fa-pepper-hot"></i> Flask</span>
+            <span class="skill-chip"><i class="fa-brands fa-node-js"></i> Node.js</span>
+            <span class="skill-chip"><i class="fa-solid fa-server"></i> Express.js</span>
             <span class="skill-chip"><i class="fa-solid fa-network-wired"></i> REST APIs</span>
+            <span class="skill-chip"><i class="fa-solid fa-key"></i> JWT Authentication</span>
+            <span class="skill-chip"><i class="fa-solid fa-lock"></i> OAuth 2.0</span>
+            <span class="skill-chip"><i class="fa-solid fa-user-shield"></i> RBAC</span>
+            <span class="skill-chip"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+            <span class="skill-chip"><i class="fa-solid fa-cubes-stacked"></i> Mongoose</span>
             <span class="skill-chip"><i class="fa-solid fa-database"></i> SQLAlchemy</span>
             <span class="skill-chip"><i class="fa-solid fa-table"></i> SQLite</span>
             <span class="skill-chip"><i class="fa-solid fa-shield-halved"></i> Pydantic</span>
+            <span class="skill-chip"><i class="fa-solid fa-list-check"></i> BullMQ</span>
+            <span class="skill-chip"><i class="fa-solid fa-memory"></i> Redis</span>
             <span class="skill-chip"><i class="fa-solid fa-user-lock"></i> Flask-Login authentication</span>
           </div>
         </div>
@@ -1854,12 +1991,14 @@
             </div>
           </div>
           <p class="skill-category-desc">
-            Integrating LLM APIs with structured output validation and deterministic fallback guards.
+            Integrating LLM APIs, prompt design, structured output validation, and deterministic fallback guards.
           </p>
           <div class="skill-chips-wrap">
             <span class="skill-chip"><i class="fa-solid fa-wand-magic-sparkles"></i> Google Gemini API (REST)</span>
             <span class="skill-chip"><i class="fa-solid fa-microchip"></i> google-genai SDK</span>
             <span class="skill-chip"><i class="fa-solid fa-code-merge"></i> Structured JSON outputs</span>
+            <span class="skill-chip"><i class="fa-solid fa-pen-fancy"></i> Prompt Design</span>
+            <span class="skill-chip"><i class="fa-solid fa-cloud"></i> Vertex AI (Foundations)</span>
             <span class="skill-chip"><i class="fa-solid fa-shield-virus"></i> Rule-based fallback logic</span>
           </div>
         </div>
@@ -1876,10 +2015,12 @@
             </div>
           </div>
           <p class="skill-category-desc">
-            Designing responsive dashboards and automated PDF/DOCX parsing and generation pipelines.
+            Designing responsive interfaces, server-rendered templates, and automated PDF/DOCX parsing and generation pipelines.
           </p>
           <div class="skill-chips-wrap">
             <span class="skill-chip"><i class="fa-solid fa-cubes"></i> Jinja2 templates</span>
+            <span class="skill-chip"><i class="fa-solid fa-file-code"></i> EJS</span>
+            <span class="skill-chip"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
             <span class="skill-chip"><i class="fa-solid fa-mobile-screen"></i> Responsive CSS</span>
             <span class="skill-chip"><i class="fa-solid fa-pen-nib"></i> UI/UX design</span>
             <span class="skill-chip"><i class="fa-solid fa-file-pdf"></i> pypdf</span>
@@ -1900,13 +2041,110 @@
             </div>
           </div>
           <p class="skill-category-desc">
-            Collaborating via distributed version control, branch management, and developer tooling.
+            Automated API testing, distributed version control, branch management, and developer tooling.
           </p>
           <div class="skill-chips-wrap">
+            <span class="skill-chip"><i class="fa-solid fa-vial"></i> Supertest</span>
+            <span class="skill-chip"><i class="fa-solid fa-flask-vial"></i> node:test</span>
             <span class="skill-chip"><i class="fa-brands fa-git-alt"></i> Git</span>
             <span class="skill-chip"><i class="fa-brands fa-github"></i> GitHub</span>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       EXPERIENCE SECTION
+       ========================================================================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Internships</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+
+      <div class="experience-list">
+        <!-- Experience 1: Cognifyz IT Solutions Pvt. Ltd. -->
+        <article class="experience-card reveal">
+          <div class="experience-header">
+            <div>
+              <h3 class="experience-role">Full Stack Development Intern</h3>
+              <div class="experience-company">Cognifyz IT Solutions Pvt. Ltd.</div>
+            </div>
+            <span class="education-timeline-badge">
+              <i class="fa-regular fa-calendar"></i>
+              08 Nov 2026 &ndash; 08 Dec 2026
+            </span>
+          </div>
+
+          <ul class="project-bullets">
+            <li>Completed all 8 tasks across four difficulty levels using Node.js, Express and EJS, from server-side validation and a vanilla JavaScript single-page app to REST APIs with filtering and pagination.</li>
+            <li>Built SecureTasks: a MongoDB and Mongoose backend with JWT authentication in httpOnly cookies, bcrypt password hashing, role-based access control, Helmet and rate limiting.</li>
+            <li>Integrated GitHub OAuth 2.0 and external APIs (Open-Meteo, REST Countries) with server-side token storage, rate limiting and in-memory caching, covered by automated tests.</li>
+            <li>Built a background job queue with exponential-backoff retries (BullMQ, Redis) and TTL caching with cache-stampede protection.</li>
+          </ul>
+
+          <div class="experience-links">
+            <a href="https://github.com/mahima-gif/cognifyz-fullstack-internship" target="_blank" rel="noopener noreferrer" class="project-btn">
+              <i class="fa-brands fa-github"></i>
+              <span>View code</span>
+            </a>
+            <a href="assets/certificates/cognifyz-internship.pdf" target="_blank" rel="noopener noreferrer" class="project-btn">
+              <i class="fa-solid fa-certificate"></i>
+              <span>View certificate</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Experience 2: VirtualWorks by Noivrn -->
+        <article class="experience-card reveal">
+          <div class="experience-header">
+            <div>
+              <h3 class="experience-role">Full Stack Development Intern</h3>
+              <div class="experience-company">VirtualWorks by Noivrn</div>
+            </div>
+            <span class="education-timeline-badge">
+              <i class="fa-regular fa-calendar"></i>
+              13 Nov 2026 &ndash; 13 Dec 2026
+            </span>
+          </div>
+
+          <ul class="project-bullets">
+            <li>Delivered five Flask and vanilla JavaScript applications with SQLite, REST APIs and API tests: Team Availability Tracker, Quote Generator with History, Coffee Rating Application, User Profile Card Generator and Quick Note Application.</li>
+            <li>Completed 146 hours with a final evaluation score of 87/100.</li>
+          </ul>
+
+          <div class="experience-subprojects" aria-label="VirtualWorks Internship Projects">
+            <a href="https://github.com/mahima-gif/team-availability-tracker" target="_blank" rel="noopener noreferrer" class="experience-project-chip">
+              <i class="fa-brands fa-github"></i>
+              <span>Team Availability Tracker</span>
+            </a>
+            <a href="https://github.com/mahima-gif/quote-generator" target="_blank" rel="noopener noreferrer" class="experience-project-chip">
+              <i class="fa-brands fa-github"></i>
+              <span>Quote Generator</span>
+            </a>
+            <a href="https://github.com/mahima-gif/coffee-rating-app" target="_blank" rel="noopener noreferrer" class="experience-project-chip">
+              <i class="fa-brands fa-github"></i>
+              <span>Coffee Rating App</span>
+            </a>
+            <a href="https://github.com/mahima-gif/profile-card-generator" target="_blank" rel="noopener noreferrer" class="experience-project-chip">
+              <i class="fa-brands fa-github"></i>
+              <span>Profile Card Generator</span>
+            </a>
+            <a href="https://github.com/mahima-gif/quick-note-app" target="_blank" rel="noopener noreferrer" class="experience-project-chip">
+              <i class="fa-brands fa-github"></i>
+              <span>Quick Note App</span>
+            </a>
+          </div>
+
+          <div class="experience-links">
+            <a href="assets/certificates/virtualworks-internship.pdf" target="_blank" rel="noopener noreferrer" class="project-btn">
+              <i class="fa-solid fa-certificate"></i>
+              <span>View certificate</span>
+            </a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -1922,6 +2160,55 @@
       </div>
 
       <div class="projects-grid">
+
+        <!-- Project 1: Cognifyz Full Stack Backend Suite (8 tasks) -->
+        <div class="project-card reveal">
+          <div class="project-card-grid">
+            <!-- Mockup Preview Column -->
+            <div class="project-preview-wrap">
+              <div class="browser-header">
+                <span class="browser-dot dot-red"></span>
+                <span class="browser-dot dot-yellow"></span>
+                <span class="browser-dot dot-green"></span>
+                <span class="browser-title-bar">cognifyz-backend-suite.local</span>
+              </div>
+              <div class="project-img-box">
+                <img src="assets/projects/cognifyz-backend-suite.jpg" alt="CityPulse OAuth 2.0 dashboard from the Cognifyz internship" class="project-img" loading="lazy">
+                <div class="project-badge-overlay">
+                  <span class="badge-status"><i class="fa-solid fa-shield-halved"></i> Node.js Backend and Security</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project Details Column -->
+            <div class="project-content-wrap">
+              <div class="project-header">
+                <h3 class="project-title">Cognifyz Full Stack Backend Suite (8 tasks)</h3>
+                <a href="https://github.com/mahima-gif/cognifyz-fullstack-internship" target="_blank" rel="noopener noreferrer" class="project-btn" aria-label="View Cognifyz Full Stack Backend Suite on GitHub">
+                  <i class="fa-brands fa-github"></i>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+
+              <div class="project-tech-tags">
+                <span class="tech-pill">Node.js</span>
+                <span class="tech-pill">Express</span>
+                <span class="tech-pill">MongoDB</span>
+                <span class="tech-pill">Mongoose</span>
+                <span class="tech-pill">JWT</span>
+                <span class="tech-pill">OAuth 2.0</span>
+                <span class="tech-pill">BullMQ</span>
+                <span class="tech-pill">Redis</span>
+              </div>
+
+              <ul class="project-bullets">
+                <li>Eight progressive tasks from server-side validation to JWT auth with role-based access control, GitHub OAuth 2.0, rate limiting and caching.</li>
+                <li>Background job queue with exponential-backoff retries and TTL caching with stampede protection.</li>
+                <li>Automated tests with Supertest and node:test.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
         
         <!-- Project 1: Smart Study Planner -->
         <div class="project-card reveal">
@@ -2115,7 +2402,52 @@
       </div>
 
       <div class="certs-grid">
-        <!-- Cert 1 -->
+        <!-- New Cert 1 (Newest): Generative AI: From Prompts to Partnership -->
+        <div class="cert-card reveal">
+          <div>
+            <div class="cert-badge-icon">
+              <i class="fa-brands fa-linkedin"></i>
+            </div>
+            <h3 class="cert-title">Generative AI: From Prompts to Partnership</h3>
+          </div>
+          <div>
+            <div class="cert-issuer">
+              <i class="fa-solid fa-building"></i>
+              <span>LinkedIn Learning &bull; Nov 2026</span>
+            </div>
+            <div class="experience-links" style="margin-top: 0.9rem;">
+              <a href="assets/certificates/linkedin-genai-prompts-to-partnership.jpeg" target="_blank" rel="noopener noreferrer" class="project-btn">
+                <i class="fa-solid fa-certificate"></i>
+                <span>View certificate</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- New Cert 2: Google Cloud Generative AI Foundations Workshop -->
+        <div class="cert-card reveal">
+          <div>
+            <div class="cert-badge-icon">
+              <i class="fa-brands fa-google"></i>
+            </div>
+            <h3 class="cert-title">Google Cloud Generative AI Foundations Workshop</h3>
+          </div>
+          <div>
+            <div class="cert-issuer">
+              <i class="fa-solid fa-building"></i>
+              <span>SmartBridge &bull; Oct 2026</span>
+            </div>
+            <p class="cert-meta">Generative AI and Prompt Design in Vertex AI</p>
+            <div class="experience-links" style="margin-top: 0.9rem;">
+              <a href="assets/certificates/google-cloud-genai.pdf" target="_blank" rel="noopener noreferrer" class="project-btn">
+                <i class="fa-solid fa-certificate"></i>
+                <span>View certificate</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cert 3 (Existing) -->
         <div class="cert-card reveal">
           <div>
             <div class="cert-badge-icon">
@@ -2298,7 +2630,7 @@
       <!-- Closing Role Requirement Banner -->
       <div class="contact-seeking-banner reveal">
         <i class="fa-solid fa-briefcase"></i>
-        <span>Aspiring Full-Stack Software Developer &bull; Currently seeking a Software / AI Internship.</span>
+        <span>Full-Stack Developer &bull; Open to Internships and Entry-Level Roles.</span>
       </div>
     </div>
   </section>
@@ -2371,8 +2703,8 @@
        2. TYPEWRITER EFFECT
        ========================================================================== */
     const roles = [
-      "Aspiring Full-Stack Developer",
-      "Python & Backend Engineer",
+      "Full-Stack Developer",
+      "Python & Node.js Backend Engineer",
       "Applied AI & LLM Integrator"
     ];
 
